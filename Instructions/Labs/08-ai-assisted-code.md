@@ -76,4 +76,4 @@ While the functionality in the GitHub Copilot web interface offers a simple AI-a
 
 ---
 
-*Source: Microsoft Learning exercise [08-ai-assisted-code](https://microsoftlearning.github.io/mslearn-ai-fundamentals/Instructions/Exercises/08-ai-assisted-code.html), used under the MIT License (see [LICENSE-MICROSOFT](../../LICENSE-MICROSOFT.md)). For this course, only the resource and project names are changed, plus a note on when to clean up.*
+*Source: Microsoft Learning exercise [08-ai-assisted-code](https://microsoftlearning.github.io/mslearn-ai-fundamentals/Instructions/Exercises/08-ai-assisted-code.html), used under the MIT License (see [LICENSE-MICROSOFT](../../LICENSE-MICROSOFT.md)). For this course, the resource and project names are changed, the Anton helper is removed, and the clean-up section is replaced by what to keep for later activities.*

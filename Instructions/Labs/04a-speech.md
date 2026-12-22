@@ -105,15 +105,14 @@ To use your agent in a custom application, you need to write code that uses the 
 
 In this exercise, you explored the Azure Speech Voice Live tool in Microsoft Foundry, and how to use it to build a conversational agent. Azure Speech includes multiple speech capabilities that you can use to build AI applications and agents that transcribe speech, or generate spoken output from text.
 
-## Clean up
+## Keep your resources
 
-> **Note**: In this course, keep your `clientops-<team>` project and its resource group, because the later labs and capstones use them. Do this clean-up only after the final capstone.
+Keep your project and the `gpt-5.4-mini` deployment for the next labs and capstones.
 
-If you have finished exploring Microsoft Foundry, delete any resources that you no longer need. This avoids accruing any unnecessary costs.
+The `speech-agent` agent is only for practice, and no later activity uses it. You can leave it, or delete just that agent from the **Agents** tab on the **Build** page.
 
-1. Open the **Azure portal** at [https://portal.azure.com](https://portal.azure.com) and select the resource group that contains the resources you created.
-1. Select **Delete resource group** and then **enter the resource group name** to confirm. The resource group is then deleted.
+> **Important**: Don't delete your `clientops-<team>` project, its Foundry resource or the resource group: the next labs and capstones use them. You delete everything at the end of the course, in the final capstone.
 
 ---
 
-*Source: Microsoft Learning exercise [04a-speech](https://microsoftlearning.github.io/mslearn-ai-fundamentals/Instructions/Exercises/04a-speech.html), used under the MIT License (see [LICENSE-MICROSOFT](../../LICENSE-MICROSOFT.md)). For this course, only the resource and project names are changed, plus a note on when to clean up.*
+*Source: Microsoft Learning exercise [04a-speech](https://microsoftlearning.github.io/mslearn-ai-fundamentals/Instructions/Exercises/04a-speech.html), used under the MIT License (see [LICENSE-MICROSOFT](../../LICENSE-MICROSOFT.md)). For this course, the resource and project names are changed, the Anton helper is removed, and the clean-up section is replaced by what to keep for later activities.*

@@ -177,9 +177,11 @@ Attackers and confused customers don't follow test scripts. In this task you act
 
 In this capstone, you turned a deployed model into a working triage assistant with instructions, tested it on clear, vague, foreign-language, risky and malicious emails, and improved it. You grounded it in part of the Client X policy so it cites clauses and drafts replies, saved it as an agent, and used it from a preview app. You also tried to break it and saw how Foundry's guardrail and your own rules work together. In the next modules, you add a full knowledge base, text and speech services, vision and document extraction to this assistant.
 
-## Clean up
+## Keep your resources
 
-Keep your project, deployment and `email-triage-agent`. You use them in later modules.
+Keep your `clientops-<team>` project, the `gpt-5.4-mini` deployment and `email-triage-agent`. The labs and capstones in the next modules use the project and the deployment, and later modules build on the assistant.
+
+> **Important**: Don't delete the project or the resource group. You delete everything at the end of the course, in the final capstone.
 
 ## Results sheet
 

@@ -266,16 +266,14 @@ In this exercise, you explored how to deploy and chat with a generative AI model
 
 The agent explored in this exercise is a simple example that demonstrates how quickly and easily you can get started with generative AI app and agent development using Microsoft Foundry. From this foundation, you could build a comprehensive agentic solution in which agents use tools to find information and automate tasks, and collaborate with one another to perform complex workflows.
 
-## Clean Up
+## Keep your resources
 
-> **Note**: In this course, keep your `clientops-<team>` project and its resource group, because the later labs and capstones use them. Do this clean-up only after the final capstone.
+Keep your project and your `gpt-5.4-mini` deployment: the next labs and capstones use them.
 
-If you have finished exploring Microsoft Foundry, you should delete the resources created in this exercise to avoid unnecessary utilization charges.
+The `computing-historian` agent is only for practice, and no later activity uses it. You can leave it, or delete just that agent: on the **Build** page, select the **Agents** tab, select `computing-historian`, and delete it.
 
-1. Open the [Azure portal](https://portal.azure.com){:target="_blank"} at `https://portal.azure.com` and view the contents of the resource group where you deployed the project used in this exercise.
-1. On the toolbar, select **Delete resource group**.
-1. Enter the resource group name and confirm that you want to delete it.
+> **Important**: Don't delete your `clientops-<team>` project, its Foundry resource or the resource group: the next labs and capstones use them. You delete everything at the end of the course, in the final capstone.
 
 ---
 
-*Source: Microsoft Learning exercise [02a-generative-ai](https://microsoftlearning.github.io/mslearn-ai-fundamentals/Instructions/Exercises/02a-generative-ai.html), used under the MIT License (see [LICENSE-MICROSOFT](../../LICENSE-MICROSOFT.md)). For this course, only the resource and project names are changed, plus a note on when to clean up.*
+*Source: Microsoft Learning exercise [02a-generative-ai](https://microsoftlearning.github.io/mslearn-ai-fundamentals/Instructions/Exercises/02a-generative-ai.html), used under the MIT License (see [LICENSE-MICROSOFT](../../LICENSE-MICROSOFT.md)). For this course, the resource and project names are changed, the Anton helper is removed, and the clean-up section is replaced by what to keep for later activities.*

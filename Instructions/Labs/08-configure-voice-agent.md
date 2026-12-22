@@ -143,16 +143,14 @@ You've successfully built a voice agent by configuring three critical layers:
 
 Voice agents excel when all three layers work together. The insights you gained from testing and tracing your agent—recognizing turn detection latency, transcription misses, and latency issues—are the same skills you'll use to optimize production voice agents.
 
-## Clean Up
+## Keep your resources
 
-> **Note**: In this course, keep your `clientops-<team>` project and its resource group, because the later labs and capstones use them. Do this clean-up only after the final capstone.
+Keep your project and the `gpt-5.4-mini` deployment for the next labs and capstones.
 
-If you've finished exploring Microsoft Foundry, delete the resources created in this exercise to avoid unnecessary charges.
+The `customer-support-agent` agent is only for practice. **Capstone 4** builds its own voice agent, `returns-voice-agent`. You can leave the practice agent, or delete just that agent from the **Agents** tab on the **Build** page.
 
-1. Open the [Azure portal](https://portal.azure.com){:target="_blank"} at `https://portal.azure.com` and view your resource group.
-1. On the toolbar, select **Delete resource group**.
-1. Enter the resource group name and confirm deletion.
+> **Important**: Don't delete your `clientops-<team>` project, its Foundry resource or the resource group: the next labs and capstones use them. You delete everything at the end of the course, in the final capstone.
 
 ---
 
-*Source: Microsoft Learning exercise [08-configure-voice-agent](https://microsoftlearning.github.io/mslearn-ai-fundamentals/Instructions/Exercises/08-configure-voice-agent.html), used under the MIT License (see [LICENSE-MICROSOFT](../../LICENSE-MICROSOFT.md)). For this course, only the resource and project names are changed, plus a note on when to clean up.*
+*Source: Microsoft Learning exercise [08-configure-voice-agent](https://microsoftlearning.github.io/mslearn-ai-fundamentals/Instructions/Exercises/08-configure-voice-agent.html), used under the MIT License (see [LICENSE-MICROSOFT](../../LICENSE-MICROSOFT.md)). For this course, the resource and project names are changed, the Anton helper is removed, and the clean-up section is replaced by what to keep for later activities.*

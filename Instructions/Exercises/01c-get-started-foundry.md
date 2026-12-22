@@ -269,16 +269,16 @@ Your project is now ready for the rest of the course. In this last task, you giv
 
 in this exercise, you explored a Microsoft Foundry project and familiarized yourself with the Microsoft Foundry portal. You then deployed a model and connected a client application to your Foundry resource. Finally, you gave the model its first job for the course: classifying a customer email with no training data.
 
-## Clean Up
+## Keep your resources
 
-> **Note**: In this course, keep your `clientops-<team>` project and its resource group, because the later labs and capstones use them. Do this clean-up only after the final capstone.
+Keep everything you created in this lab. You use it in **Capstone 1** and in every module after that:
 
-If you have finished exploring Microsoft Foundry, you should delete the resources created in this exercise to avoid unnecessary utilization charges.
+- the `clientops-<team>` project and its Foundry resource, `clientops-<team>-resource`
+- the `gpt-5.4-mini` model deployment
+- the resource group, `rg-clientops-<team>`
 
-1. Open the [Azure portal](https://portal.azure.com){:target="_blank"} at `https://portal.azure.com` and view the contents of the resource group where you deployed the project used in this exercise.
-1. On the toolbar, select **Delete resource group**.
-1. Enter the resource group name and confirm that you want to delete it.
+> **Important**: Don't delete the resource group or the project. You delete everything at the end of the course, in the final capstone.
 
 ---
 
-*Source: steps adapted from Microsoft Learning exercise [00-explore-foundry](https://microsoftlearning.github.io/mslearn-ai-fundamentals/Instructions/Exercises/00-explore-foundry.html), used under the MIT License (see [LICENSE-MICROSOFT](../../LICENSE-MICROSOFT.md)). For this course, the names are changed, a course task is added before the summary, and the clean-up section has a note on when to do it.*
+*Source: steps adapted from Microsoft Learning exercise [00-explore-foundry](https://microsoftlearning.github.io/mslearn-ai-fundamentals/Instructions/Exercises/00-explore-foundry.html), used under the MIT License (see [LICENSE-MICROSOFT](../../LICENSE-MICROSOFT.md)). For this course, the names are changed, a course task is added before the summary, and the clean-up section is replaced by what to keep for later activities.*
