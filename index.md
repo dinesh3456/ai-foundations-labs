@@ -64,8 +64,15 @@ Most activities run in the Microsoft Foundry portal and need no programming. Wor
 
 > **Note**: Knowledge retrieval with Foundry IQ was covered in the Module 2 lab **Get started with Foundry IQ**. Capstone 6 uses the knowledge base you built in Capstone 2.
 
+## Final capstone
+
+| Order | Activity | Type | Duration | Needs Azure |
+|---|---|---|---|---|
+| 1 | [Final capstone: Run the client-operations AI assistant end to end](Instructions/Capstones/07-final-capstone.md) | Capstone | 180 min | Yes |
+
+> **Important**: The final capstone ends with the steps to delete your Azure resources. Until then, keep everything you create in the labs and capstones.
+
 ## Data
 
 The [Data](https://github.com/dinesh3456/ai-foundations-labs/tree/main/Data) folder holds the synthetic files the capstones use: the Client X policy, the customer emails, the order records, the customer photos and the receipts. Each capstone page links to the files it needs.
 
-> **Note**: More modules are added here as they become available.
