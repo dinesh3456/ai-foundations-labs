@@ -22,6 +22,7 @@ Use these names in every lab and capstone, so that what you create in one activi
 | Triage agent | `email-triage-agent` | Capstone 1 | Kept for later modules |
 | Knowledge base | `client-x-knowledge`, with sources `client-x-policy` and `client-x-orders` | Capstone 2 | Capstones 4, 6 and the final capstone |
 | Policy agent | `client-policy-agent` | Capstone 2 | Capstone 6 and the final capstone |
+| Enquiry analyst agent | `enquiry-analyst-agent` | Capstone 3 | Final capstone |
 | Voice agent | `returns-voice-agent` | Capstone 4 | Final capstone |
 | Case agent | `clientops-case-assistant` | Final capstone | |
 

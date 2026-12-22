@@ -29,6 +29,13 @@ Most activities run in the Microsoft Foundry portal and need no programming. Wor
 
 > **Note**: The Foundry IQ lab creates an Azure AI Search resource that is charged for every hour it exists. Do it when your facilitator tells you, close to Capstone 2.
 
+## Module 3: Natural language processing and text analytics
+
+| Order | Activity | Type | Duration | Needs Azure |
+|---|---|---|---|---|
+| 1 | [Get started with text analysis](Instructions/Labs/03b-text-analysis.md) | Lab | 25 min | Yes |
+| 2 | [Capstone 3: Analyze customer enquiries with Azure Language and an agent](Instructions/Capstones/03-capstone-enquiry-analysis.md) | Capstone | 75 min | Yes |
+
 ## Data
 
 The [Data](https://github.com/dinesh3456/ai-foundations-labs/tree/main/Data) folder holds the synthetic files the capstones use: the Client X policy, the customer emails and the order records. Each capstone page links to the files it needs.
