@@ -19,8 +19,18 @@ Most activities run in the Microsoft Foundry portal and need no programming. Wor
 | 2 | [Get started with Microsoft Foundry](Instructions/Exercises/01c-get-started-foundry.md) | Lab | 40 min | Yes |
 | 3 | [Capstone 1: Build your first client-operations assistant](Instructions/Capstones/01-capstone-foundation-design.md) | Capstone | 75 min | Yes |
 
+## Module 2: Generative AI, LLMs, prompting, grounding and agents
+
+| Order | Activity | Type | Duration | Needs Azure |
+|---|---|---|---|---|
+| 1 | [Get started with generative AI and agents](Instructions/Labs/02a-generative-ai.md) | Lab | 35 min | Yes |
+| 2 | [Get started with Foundry IQ](Instructions/Labs/07-foundry-iq.md) | Lab | 20 min | Yes |
+| 3 | [Capstone 2: Ground your assistant in the Client X policy](Instructions/Capstones/02-capstone-policy-agent.md) | Capstone | 90 min | Yes |
+
+> **Note**: The Foundry IQ lab creates an Azure AI Search resource that is charged for every hour it exists. Do it when your facilitator tells you, close to Capstone 2.
+
 ## Data
 
-The [Data](https://github.com/dinesh3456/ai-foundations-labs/tree/main/Data) folder holds the synthetic files the capstone uses: the Client X policy and the customer emails.
+The [Data](https://github.com/dinesh3456/ai-foundations-labs/tree/main/Data) folder holds the synthetic files the capstones use: the Client X policy, the customer emails and the order records. Each capstone page links to the files it needs.
 
 > **Note**: More modules are added here as they become available.

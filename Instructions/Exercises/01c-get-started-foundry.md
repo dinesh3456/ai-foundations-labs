@@ -30,6 +30,8 @@ Microsoft Foundry uses *projects* to organize models, resources, data, and other
 
     > **Tip**: Depending on your permissions in the Azure subscription, you may need to clear the option to set up recommended resources.
 
+    > **Note**: If you can't create the project, the Foundry resource or the resource group, your account doesn't have permission to create them. Ask your facilitator, who can create them for you or change your access.
+
 1. Wait for your project to be created. It may take a few minutes. After creating or selecting a project in the new Foundry portal, it should open in a page similar to the following image:
 
     ![Screenshot of the Foundry project home page.](../Labs/media/foundry-portal-home.png)

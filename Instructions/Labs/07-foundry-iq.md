@@ -1,6 +1,6 @@
 ---
 lab:
-  module: 'Module 2 or 6 (see index)'
+  module: 'Module 2'
   title: Get started with Foundry IQ in Microsoft Foundry
   description: Use Foundry IQ to connect an agent to knowledge.
   level: 200
@@ -79,7 +79,7 @@ Foundry IQ is a central connection point for data sources that agents can use as
 
 ### Download expenses policy documentation
 
-1. Open a new browser tab, and navigate to the **[expenses_policy.docx](https://microsoftlearning.github.io/mslearn-ai-fundamentals/data/expenses_policy.docx){:target="_blank"}** at `https://microsoftlearning.github.io/mslearn-ai-fundamentals/data/expenses_policy.docx`. We'll use this to provide a knowledge source that the agent can use to answer questions about expense claims.
+1. Open a new browser tab, and navigate to **[expenses_policy.docx](data/expenses_policy.docx){:target="_blank"}**. We'll use this to provide a knowledge source that the agent can use to answer questions about expense claims.
 
     > **Tip**: This is a very small document for the purposes of this lab. In reality, an enterprise knowedge base would likely consist of a large volume of data - often in one or more databases or other enterprise systems.
 
@@ -102,6 +102,8 @@ Foundry IQ is a central connection point for data sources that agents can use as
     - **Resource group**: *The resource group containing your Microsoft Foundry resource.*
     - **Region**: Any available region.
     - **Pricing tier**: Basic
+
+    > **Note**: If you can't create the resource, or the portal offers a Foundry IQ resource that is **Managed by Foundry** instead, ask your facilitator which one to use. Creating the resource needs permission to create resources in your resource group.
 
 1. Wait for the Foundry IQ resource to be created and configured for secure access.
 
@@ -138,7 +140,7 @@ Foundry IQ is a central connection point for data sources that agents can use as
 
     ![Screenshot of the AI Search access control page.](./media/ai_search_iam.png)
 
-1. In the **Add** drop-down list, select **Add role assignment**. Then, on the **Role** tab, search for and select the `Search Data Index Reader` role, and then select **Next**.
+1. In the **Add** drop-down list, select **Add role assignment**. Then, on the **Role** tab, search for and select the `Search Index Data Reader` role, and then select **Next**.
 
     ![Screenshot of the Add role assignment (role) page.](./media/add_role_assignment_role.png)
 
@@ -146,7 +148,10 @@ Foundry IQ is a central connection point for data sources that agents can use as
 
     ![Screenshot of the Add role assignment (member) page.](./media/add_role_assignment_member.png)
 
-1. Complete the process to **Review and assign** the role membership to add you Foundry project's managed identity to the *Search Data Index Reader* role. your Foundry IQ search resource.
+1. Complete the process to **Review and assign** the role membership to add your Foundry project's managed identity to the *Search Index Data Reader* role on your Foundry IQ search resource.
+
+    > **Note**: If **Add role assignment** is not available or the assignment fails, your account isn't allowed to assign roles. Ask your facilitator to assign the *Search Index Data Reader* role on `clientops-<yourname>-search` to your project's managed identity, and continue when it's done.
+
 1. Close the tab containing the Azure portal and return to the Foundry portal; where your knowledge store page should still be open.
 
 ## Use the knowledge store in the expenses agent
@@ -192,4 +197,4 @@ The `expenses-agent` agent and the `expenses-documentation` knowledge base are o
 
 ---
 
-*Source: Microsoft Learning exercise [07-foundry-iq](https://microsoftlearning.github.io/mslearn-ai-fundamentals/Instructions/Exercises/07-foundry-iq.html), used under the MIT License (see [LICENSE-MICROSOFT](../../LICENSE-MICROSOFT.md)). For this course, the resource and project names are changed, the Anton helper is removed, and the clean-up section is replaced by what to keep for later activities.*
+*Source: Microsoft Learning exercise [07-foundry-iq](https://microsoftlearning.github.io/mslearn-ai-fundamentals/Instructions/Exercises/07-foundry-iq.html), used under the MIT License (see [LICENSE-MICROSOFT](../../LICENSE-MICROSOFT.md)). For this course, the resource and project names are changed, the Anton helper is removed, and the clean-up section is replaced by what to keep for later activities. The expenses policy file is a copy of Microsoft's, the role name is corrected to the one the portal shows, and notes are added for accounts with limited permissions.*
