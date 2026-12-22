@@ -55,8 +55,17 @@ Most activities run in the Microsoft Foundry portal and need no programming. Wor
 
 > **Note**: The image-generation steps need a text-to-image model, such as `gpt-image-1-mini`. Which models you can deploy depends on your subscription and region.
 
+## Module 6: Information extraction, document intelligence and knowledge retrieval
+
+| Order | Activity | Type | Duration | Needs Azure |
+|---|---|---|---|---|
+| 1 | [Get started with information extraction](Instructions/Labs/06a-content-understanding.md) | Lab | 25 min | Yes |
+| 2 | [Capstone 6: Extract receipt data and check it against the order records](Instructions/Capstones/06-capstone-receipt-extraction.md) | Capstone | 90 min | Yes |
+
+> **Note**: Knowledge retrieval with Foundry IQ was covered in the Module 2 lab **Get started with Foundry IQ**. Capstone 6 uses the knowledge base you built in Capstone 2.
+
 ## Data
 
-The [Data](https://github.com/dinesh3456/ai-foundations-labs/tree/main/Data) folder holds the synthetic files the capstones use: the Client X policy, the customer emails, the order records and the customer photos. Each capstone page links to the files it needs.
+The [Data](https://github.com/dinesh3456/ai-foundations-labs/tree/main/Data) folder holds the synthetic files the capstones use: the Client X policy, the customer emails, the order records, the customer photos and the receipts. Each capstone page links to the files it needs.
 
 > **Note**: More modules are added here as they become available.

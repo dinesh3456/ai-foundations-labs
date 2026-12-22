@@ -37,7 +37,7 @@ Azure Content Understanding is a Foundry service that uses AI models to turn uns
 
 ### Use OCR to read text in an image
 
-Suppose you want to find information related to a piece of computer hardware or some other item with information printed on it. A first step might be to digitize the text so you can use it to look up details on the Internet or in an AI assistant. You can use an AI technique called optical character recognition (OCR) to "read" text in images.al
+Suppose you want to find information related to a piece of computer hardware or some other item with information printed on it. A first step might be to digitize the text so you can use it to look up details on the Internet or in an AI assistant. You can use an AI technique called optical character recognition (OCR) to "read" text in images.
 
 1. In the Foundry portal, navigate to the tool bar at the top of the screen and select **Build**.
 1. On the *Build* page, in the menu on the left-side of the screen (which you may need to expand), select the **Services** page.
@@ -54,13 +54,10 @@ Suppose you want to find information related to a piece of computer hardware or 
 
 1. In the pane on the right, review the **Markdown**, **Paragraphs**, and **Result** tabs to see the data that has been read from the document by the analyzer.
 
-1. In a new browser tab, download **[pcbs.zip](https://aka.ms/pcb-images){:target="_blank"}** from `https://aka.ms/pcb-images`, and extract the zipped archive to your local computer (in any folder). These files are images of printed circuit boards that contain text.
-1. Upload any of the PCB images, and view it in the main content area of the app.
+1. Download **[06 Receipts.zip](../../Data/06%20Receipts.zip)**, and extract the zipped archive to your local computer (in any folder). These files are images of Client X receipts that contain text. You use them again in **Capstone 6**.
+1. Upload one of the receipt images (for example **R01_kettle.png**), and view it in the main content area of the app.
 1. Run analysis on the uploaded image and review the results.
-
-    ![Screenshot of the table results of receipt analysis.](./media/content-understanding-pcb.png)
-
-1. Repeat the process to analyze the other PCB images you downloaded.
+1. Repeat the process to analyze the other receipt images you downloaded.
 
     > **Tip**: Try uploading any images that contain legible text.
 
@@ -227,4 +224,4 @@ This lab didn't create anything new that you need to remove. Keep your project a
 
 ---
 
-*Source: Microsoft Learning exercise [06a-content-understanding](https://microsoftlearning.github.io/mslearn-ai-fundamentals/Instructions/Exercises/06a-content-understanding.html), used under the MIT License (see [LICENSE-MICROSOFT](../../LICENSE-MICROSOFT.md)). For this course, the resource and project names are changed, the Anton helper is removed, and the clean-up section is replaced by what to keep for later activities.*
+*Source: Microsoft Learning exercise [06a-content-understanding](https://microsoftlearning.github.io/mslearn-ai-fundamentals/Instructions/Exercises/06a-content-understanding.html), used under the MIT License (see [LICENSE-MICROSOFT](../../LICENSE-MICROSOFT.md)). For this course, the resource and project names are changed, the Anton helper is removed, the course's own receipt images replace the circuit board images, and the clean-up section is replaced by what to keep for later activities.*

@@ -1,6 +1,6 @@
 # AI Foundations Deep Dive: labs and capstones
 
-Exercises and capstones for the **AI Foundations Deep Dive** course (AI-901 with advanced concepts), module by module. Start at [index.md](index.md). Modules 1 to 5 are available now; later modules are added as they are ready.
+Exercises and capstones for the **AI Foundations Deep Dive** course (AI-901 with advanced concepts), module by module. Start at [index.md](index.md). Modules 1 to 6 are available now; later modules are added as they are ready.
 
 ## Contents
 
