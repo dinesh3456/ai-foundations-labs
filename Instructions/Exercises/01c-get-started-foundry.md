@@ -246,7 +246,7 @@ Now that you have a Microsoft Foundry resource in Azure, you can use its models 
 
 ## Prepare the project for the course
 
-Your project is now ready for the rest of the course. In this last task, you give your model its first client-operations job.
+Your project is now ready for the rest of the course. In this last task, you give your model its first client-operations job, and record your project details.
 
 1. Return to the browser tab containing the Foundry portal. On the **Build** page, in the navigation pane, select **Models**, and then select your `gpt-5.4-mini` deployment to open it in the model playground.
 1. In the pane on the left, in the **Instructions** box, replace the existing text with:
@@ -263,7 +263,15 @@ Your project is now ready for the rest of the course. In this last task, you giv
 
     Hopefully the model replied `damage_claim`, with a reason about the cracked base. You have just used a general model as a classifier with no training data, which is called *zero-shot classification*. A traditional machine learning model would need hundreds of labelled emails to learn the same job.
 
-1. Record your project name, region, project endpoint and model deployment name. You need them in **Capstone 1**.
+1. Set up a course folder on your computer, where you keep your work for the whole course:
+    - In **Documents** (or another place you can find again), create a folder named `AI Foundations Course`.
+    - Inside it, create a folder named `Project details`.
+1. Download the project record file: **[Project-Record.docx](../../Downloads/Project-Record.docx)**. Move it into your `Project details` folder, and rename it `Project-Record-<team>.docx`, for example `Project-Record-team3.docx`.
+1. Open the file, and fill in your name, team, project name, Foundry resource, resource group, region, project endpoint and model deployment name. The file shows where to find each one. Save the file.
+
+    > **Important**: Don't write the project API key in this file. Copy it from the project's **Home** page whenever you need it.
+
+    You need these details in **Capstone 1** and in every capstone after that.
 
 ## Summary
 
