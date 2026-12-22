@@ -1,6 +1,6 @@
 # AI Foundations Deep Dive: labs and capstones
 
-Labs and capstones for the **AI Foundations Deep Dive** course (AI-901 with advanced concepts). Start at [index.md](index.md).
+Exercises and capstones for the **AI Foundations Deep Dive** course (AI-901 with advanced concepts), module by module. Start at [index.md](index.md). Module 1 is available now; later modules are added as they are ready.
 
 ## Contents
 
@@ -8,12 +8,12 @@ Labs and capstones for the **AI Foundations Deep Dive** course (AI-901 with adva
 index.md                  Home page: every activity, by module
 naming-conventions.md     The names to use in every lab and capstone
 Instructions/
-  Labs/                   Microsoft's Foundry labs, with only our course names changed
-  Exercises/              Course exercise for the Module 1 lab
+  Exercises/              Course exercises (the Module 1 lab)
+  Labs/                   Microsoft's Foundry labs with our course names, opened from the exercises
   Capstones/              Capstone guides
 Data/                     Synthetic data used by the capstone
 LICENSE-MICROSOFT.md      MIT License for the Microsoft lab content
-_config.yml               GitHub Pages settings
+_config.yml, _layouts/, assets/   GitHub Pages settings and site style
 ```
 
 ## Microsoft labs

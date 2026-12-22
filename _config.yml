@@ -1,8 +1,17 @@
-# GitHub Pages settings. Any Jekyll theme works; this one is neutral and public.
-remote_theme: pages-themes/minimal@v0.2.0
-plugins:
-  - jekyll-remote-theme
+# GitHub Pages settings. The site uses its own layout in _layouts/default.html.
 title: AI Foundations Deep Dive
-description: Exercises and capstones for the AI Foundations Deep Dive course
+description: Labs and capstones for the AI Foundations Deep Dive course
+markdown: kramdown
+plugins:
+  - jekyll-relative-links
+  - jekyll-optional-front-matter
+relative_links:
+  enabled: true
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
 exclude:
   - README.md
+  - .gitignore
