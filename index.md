@@ -36,6 +36,16 @@ Most activities run in the Microsoft Foundry portal and need no programming. Wor
 | 1 | [Get started with text analysis](Instructions/Labs/03b-text-analysis.md) | Lab | 25 min | Yes |
 | 2 | [Capstone 3: Analyze customer enquiries with Azure Language and an agent](Instructions/Capstones/03-capstone-enquiry-analysis.md) | Capstone | 75 min | Yes |
 
+## Module 4: Speech, voice interaction and conversational AI
+
+| Order | Activity | Type | Duration | Needs Azure |
+|---|---|---|---|---|
+| 1 | [Get started with speech](Instructions/Labs/04a-speech.md) | Lab | 25 min | Yes |
+| 2 | [Get started with voice agents](Instructions/Labs/08-configure-voice-agent.md) | Lab | 30 min | Yes |
+| 3 | [Capstone 4: Build a voice support agent](Instructions/Capstones/04-capstone-voice-agent.md) | Capstone | 90 min | Yes |
+
+> **Note**: The voice activities need a microphone, ideally a headset, and Chrome or Edge.
+
 ## Data
 
 The [Data](https://github.com/dinesh3456/ai-foundations-labs/tree/main/Data) folder holds the synthetic files the capstones use: the Client X policy, the customer emails and the order records. Each capstone page links to the files it needs.
