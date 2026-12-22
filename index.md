@@ -15,7 +15,7 @@ Most activities run in the Microsoft Foundry portal and need no programming. Wor
 
 | Order | Activity | Type | Duration | Needs Azure |
 |---|---|---|---|---|
-| 1 | [Explore AI workloads](https://microsoftlearning.github.io/mslearn-ai-concepts/Instructions/exercises/00-ai-workloads.html) | Demo (Microsoft Learn exercise) | 15 min | No |
+| 1 | [Explore AI workloads](Instructions/Labs/00-ai-workloads.md) | Demo | 15 min | No |
 | 2 | [Get started with Microsoft Foundry](Instructions/Exercises/01c-get-started-foundry.md) | Lab | 40 min | Yes |
 | 3 | [Capstone 1: Build your first client-operations assistant](Instructions/Capstones/01-capstone-foundation-design.md) | Capstone | 75 min | Yes |
 
