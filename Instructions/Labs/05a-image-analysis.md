@@ -37,7 +37,7 @@ Microsoft Foundry uses *projects* to organize models, resources, data, and other
 
 Computer vision models enable AI systems to interpret image-based data, such as photographs, videos, and other visual elements. In this exercise, you'll explore how the computer vision can be used in an agent to help identify vintage computer hardware.
 
-1. In a new browser tab, download **[images.zip](https://microsoftlearning.github.io/mslearn-ai-fundamentals/data/images.zip){:target="_blank"}** `https://microsoftlearning.github.io/mslearn-ai-fundamentals/data/images.zip` to your local computer.
+1. Download **[images.zip](data/images.zip)** to your local computer.
 1. Extract the downloaded archive in a local folder to see the files it contains. These files are the images you'll use AI to analyze.
 1. Return to the browser tab containing your Microsoft Foundry project.
 In the Navigation pane, select the **Catalog** page.
@@ -111,7 +111,7 @@ To develop a client app or agent that can use the model to interpret images, you
     print(f"answer: {response.output_text}")
     ```
 
-    > **Tip**: If you are using a work or school account to sign into Azure, and you have sufficient permissions in the Azure subscription, you can open the sample code in VS Code for Web to experiment with image-based input content. You can obtain the **key** for your service in the **Code** tab of the model playground (above the sample code) and you can use the image **[joystick.png](https://microsoftlearning.github.io/mslearn-ai-fundamentals/data/joystick.png){:target="_blank"}** at `https://microsoftlearning.github.io/mslearn-ai-fundamentals/data/joystick.png`. To learn more about using the OpenAI API to analyze images, see the [OpenAI documentation](https://platform.openai.com/docs/guides/images-vision#analyze-images).
+    > **Tip**: If you are using a work or school account to sign into Azure, and you have sufficient permissions in the Azure subscription, you can open the sample code in VS Code for Web to experiment with image-based input content. You can obtain the **key** for your service in the **Code** tab of the model playground (above the sample code) and you can use the image **[joystick.png](data/joystick.png)** at `https://labs.mycloudbeaver.com/Instructions/Labs/data/joystick.png`. To learn more about using the OpenAI API to analyze images, see the [OpenAI documentation](https://platform.openai.com/docs/guides/images-vision#analyze-images).
 
 ## Use a generative AI model to create new images
 
@@ -187,4 +187,4 @@ Keep your project, the `gpt-5.4-mini` deployment and the text-to-image model dep
 
 ---
 
-*Source: Microsoft Learning exercise [05a-image-analysis](https://microsoftlearning.github.io/mslearn-ai-fundamentals/Instructions/Exercises/05a-image-analysis.html), used under the MIT License (see [LICENSE-MICROSOFT](../../LICENSE-MICROSOFT.md)). For this course, the resource and project names are changed, the Anton helper is removed, and the clean-up section is replaced by what to keep for later activities.*
+*Source: Microsoft Learning exercise [05a-image-analysis](https://microsoftlearning.github.io/mslearn-ai-fundamentals/Instructions/Exercises/05a-image-analysis.html), used under the MIT License (see [LICENSE-MICROSOFT](../../LICENSE-MICROSOFT.md)). For this course, the resource and project names are changed, the Anton helper is removed, the image files are hosted in this course's repository, and the clean-up section is replaced by what to keep for later activities.*

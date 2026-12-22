@@ -46,8 +46,17 @@ Most activities run in the Microsoft Foundry portal and need no programming. Wor
 
 > **Note**: The voice activities need a microphone, ideally a headset, and Chrome or Edge.
 
+## Module 5: Computer vision, multimodal and visual generation
+
+| Order | Activity | Type | Duration | Needs Azure |
+|---|---|---|---|---|
+| 1 | [Get started with computer vision](Instructions/Labs/05a-image-analysis.md) | Lab | 30 min | Yes |
+| 2 | [Capstone 5: Review customer photos with a multimodal model](Instructions/Capstones/05-capstone-visual-review.md) | Capstone | 90 min | Yes |
+
+> **Note**: The image-generation steps need a text-to-image model, such as `gpt-image-1-mini`. Which models you can deploy depends on your subscription and region.
+
 ## Data
 
-The [Data](https://github.com/dinesh3456/ai-foundations-labs/tree/main/Data) folder holds the synthetic files the capstones use: the Client X policy, the customer emails and the order records. Each capstone page links to the files it needs.
+The [Data](https://github.com/dinesh3456/ai-foundations-labs/tree/main/Data) folder holds the synthetic files the capstones use: the Client X policy, the customer emails, the order records and the customer photos. Each capstone page links to the files it needs.
 
 > **Note**: More modules are added here as they become available.
