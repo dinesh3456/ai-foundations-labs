@@ -12,20 +12,7 @@ lab:
 
 # Get started with generative AI and agents in Microsoft Foundry
 
-![Image of Anton.](./media/anton-icon.png)<br/>**Hi, I'm Anton.**<br/>I'll be here to help you with hints and tips as you work through this lab, in which you'll deploy a generative AI model and create an agent.
-
-If you want more interactive help, you can chat with me in the *[Ask Anton](https://aka.ms/choose-anton){:target="_blank"}* app.
-
-<details>
-<strong><i><a href="https://aka.ms/choose-anton" target="_blank">Ask Anton</a></i></strong> is a generative AI agent that can answer questions about AI concepts and Microsoft Foundry technologies. It's available in two versions at <code>https://aka.ms/choose-anton</code>:
-<ul>
-<li><strong>Azure-based</strong>: Best experience <i>(requires an Azure subscription and deployment of a model in a Foundry project)</i>.</li>
-<li><strong>Browser-based</strong>: Use a small language model in your browser <i>(reduced functionality - may be slow or work only in "basic" mode in older/lower-spec devices)</i>.</li>
-</ul>
-<blockquote><i>Ask Anton is <u>not</u> a supported Microsoft product or a component of Microsoft Learn or AI Skills Navigator.</i>
-</blockquote>
-</details>
-<hr/>
+In this lab, you'll deploy a generative AI model and create an agent.
 
 This lab should take approximately **35** minutes to complete.
 
@@ -42,7 +29,7 @@ Microsoft Foundry uses *projects* to organize models, resources, data, and other
     - **Resource group**: `rg-clientops-<team>` *(or the resource group your facilitator gives you)*
     - **Region**: Select any of the **AI Foundry recommended** regions in [this list](https://learn.microsoft.com/azure/foundry/openai/how-to/responses#supported-regions){:target="_blank"}
 
-    > ![Image of Anton.](./media/anton-icon.png)<br/>**Tip**: Depending on your permissions in the Azure subscription, you may need to clear the option to set up recommended resources.
+    > **Tip**: Depending on your permissions in the Azure subscription, you may need to clear the option to set up recommended resources.
 
 1. Wait for your project to be created, and close any welcome dialogs that are displayed. It may take a few minutes. After creating or selecting a project in the new Foundry portal, it should open in a page similar to the following image:
 
@@ -58,13 +45,12 @@ At the heart of every AI agent, there's a large language model (LLM). Let's find
 
     ![Screenshot of the AI Foundry model catalog.](./media/discover_page.png)
 
-
 1. On the **Models** tab, search the catalog for the `gpt-5.4-mini` model, and view the page for this model, which describes its features and capabilities.
 
     ![Screenshot of the gpt-5-mini model page.](./media/gpt-5-mini_page.png)
 
     
-    > ![Image of Anton.](./media/anton-icon.png)<br/>**Tip**: If you already have a *gpt* model deployment, you can use it instead of deploying a new one. Model availability in a project is subject to regional quotas. If you don't have enough quota to deploy the model in your project's region, you can use a different chat-enabled *gpt* model that supports chat completion. Alternatively, you can create a new project in a different region.
+    > **Tip**: If you already have a *gpt* model deployment, you can use it instead of deploying a new one. Model availability in a project is subject to regional quotas. If you don't have enough quota to deploy the model in your project's region, you can use a different chat-enabled *gpt* model that supports chat completion. Alternatively, you can create a new project in a different region.
 
 1. Use the **Deploy** button to deploy the model using the default settings. Deployment may take a minute or so. If deployment with the default settings fails, you can try using custom settings.
 
@@ -85,7 +71,7 @@ You can use the playground to explore the model by chatting with it.
 
 1. Enter a follow-up prompt, such as `Tell me more about her work with Charles Babbage.` and review the response.
 
-    > ![Image of Anton.](./media/anton-icon.png)<br/>**Tip**: Generative AI chat applications often include the conversation history in the prompt; so the context of the conversation is retained between messages. In this case, "her" is interpreted as referring to Ada Lovelace.
+    > **Tip**: Generative AI chat applications often include the conversation history in the prompt; so the context of the conversation is retained between messages. In this case, "her" is interpreted as referring to Ada Lovelace.
 
 1. In the model playground, at the top-right of the chat pane, use the **New chat** button to restart the conversation and remove the conversation history.
 
@@ -95,7 +81,7 @@ You can use the playground to explore the model by chatting with it.
 
     The response should reflect the explicit instructions in the prompt.
 
-    > ![Image of Anton.](./media/anton-icon.png)<br>**Tip**: The difference in the response illustrates a key feature of using an LLM. LLM responses are generated dynamically by the model - not looked up in a static data source. On the one hand, this makes LLMs more flexible; but on the other hand it means that the response generated may not be *grounded* in authoritative facts. Later, we'll explore how to add a knowledge source to ground generative AI responses.
+    > **Tip**: The difference in the response illustrates a key feature of using an LLM. LLM responses are generated dynamically by the model - not looked up in a static data source. On the one hand, this makes LLMs more flexible; but on the other hand it means that the response generated may not be *grounded* in authoritative facts. Later, we'll explore how to add a knowledge source to ground generative AI responses.
 
 ## Specify *instructions*
 
@@ -272,7 +258,7 @@ After deploying a client application for your agent, users can submit prompts to
 
     ![Screenshot of the Cost Control page for a project.](./media/cost-control.png)
 
-    > ![Anton avatar.](./media/anton-icon.png)<br/>**Note**: Observability and cost management (sometimes referred to as *FinOps*) is a critical element of an agentic solution, and goes beyond token costs for individual agents (though that is an important consideration). See [Cost and FinOps in Microsoft Foundry](https://learn.microsoft.com/azure/foundry/concepts/manage-costs){:target="_blank"} for more information.
+    > **Note**: Observability and cost management (sometimes referred to as *FinOps*) is a critical element of an agentic solution, and goes beyond token costs for individual agents (though that is an important consideration). See [Cost and FinOps in Microsoft Foundry](https://learn.microsoft.com/azure/foundry/concepts/manage-costs){:target="_blank"} for more information.
 
 ## Summary
 
@@ -289,8 +275,6 @@ If you have finished exploring Microsoft Foundry, you should delete the resource
 1. Open the [Azure portal](https://portal.azure.com){:target="_blank"} at `https://portal.azure.com` and view the contents of the resource group where you deployed the project used in this exercise.
 1. On the toolbar, select **Delete resource group**.
 1. Enter the resource group name and confirm that you want to delete it.
-
-> ![Anton avatar.](./media/anton-icon.png)<br/>If you used the [*Ask Anton*](https://aka.ms/choose-anton){:target="_blank"} app during this lab, we'd love you to [tell us about your experience with it](https://forms.office.com/r/fC0ndfBQeK){:target="_blank"}!
 
 ---
 

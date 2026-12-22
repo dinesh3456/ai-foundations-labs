@@ -9,20 +9,7 @@ lab:
 
 # Get started with Microsoft Foundry
 
-![Image of Anton.](../Labs/media/anton-icon.png)<br/>**Hi, I'm Anton.**<br/>I'll be here to help you with hints and tips as you work through this lab, in which you'll create and explore a Microsoft Foundry project, and explore the assets that you can create to support an AI application.
-
-If you want more interactive help, you can chat with me in the *[Ask Anton](https://aka.ms/choose-anton){:target="_blank"}* app.
-
-<details>
-<strong><i><a href="https://aka.ms/choose-anton" target="_blank">Ask Anton</a></i></strong> is a generative AI agent that can answer questions about AI concepts and Microsoft Foundry technologies. It's available in two versions at <code>https://aka.ms/choose-anton</code>:
-<ul>
-<li><strong>Azure-based</strong>: Best experience <i>(requires an Azure subscription and deployment of a model in a Foundry project)</i>.</li>
-<li><strong>Browser-based</strong>: Use a small language model in your browser <i>(reduced functionality - may be slow or work only in "basic" mode in older/lower-spec devices)</i>.</li>
-</ul>
-<blockquote><i>Ask Anton is <u>not</u> a supported Microsoft product or a component of Microsoft Learn or AI Skills Navigator.</i>
-</blockquote>
-</details>
-<hr/>
+In this lab, you'll create and explore a Microsoft Foundry project, and explore the assets that you can create to support an AI application.
 
 This exercise should take approximately **40** minutes to complete: about 30 minutes for the Microsoft lab steps and 10 minutes for the course steps at the end.
 
@@ -41,7 +28,7 @@ Microsoft Foundry uses *projects* to organize models, resources, data, and other
     - **Resource group**: `rg-clientops-<team>` *(or the resource group your facilitator gives you)*
     - **Region**: Select any of the **AI Foundry recommended** regions in [this list](https://learn.microsoft.com/azure/foundry/openai/how-to/responses#supported-regions){:target="_blank"}
 
-    > ![Image of Anton.](../Labs/media/anton-icon.png)<br/>**Tip**: Depending on your permissions in the Azure subscription, you may need to clear the option to set up recommended resources.
+    > **Tip**: Depending on your permissions in the Azure subscription, you may need to clear the option to set up recommended resources.
 
 1. Wait for your project to be created. It may take a few minutes. After creating or selecting a project in the new Foundry portal, it should open in a page similar to the following image:
 
@@ -65,7 +52,7 @@ Microsoft Foundry projects are based on resources in your Azure subscription. Le
 
 1. In the Foundry portal toolbar, select the *Microsoft Foundry* logo to return to the Foundry portal home page, and tview the home page for your project.
 
-    > ![Image of Anton.](../Labs/media/anton-icon.png)<br/>**Tip**: When you return to the Home page initially, your parent resource may still be selected. Selecting your project enables you to use the portal to work with project-specific assets.
+    > **Tip**: When you return to the Home page initially, your parent resource may still be selected. Selecting your project enables you to use the portal to work with project-specific assets.
 
 ## Explore the Microsoft Foundry portal
 
@@ -108,7 +95,6 @@ The Microsoft Foundry portal is where you create and manage agents and AI servic
 
      On this page, you can manage operations for your AI solution, including cost management, compliance, quotas, and connectivity.
 
-
 ## Deploy a model
 
 Your Microsoft Foundry resource provides an endpoint in which you can deploy models and use them from applications and agents.
@@ -124,7 +110,7 @@ Your Microsoft Foundry resource provides an endpoint in which you can deploy mod
     ![Screenshot of the gpt-5-mini model page.](../Labs/media/gpt-5-mini_page.png)
 
     
-    > ![Image of Anton.](../Labs/media/anton-icon.png)<br/>**Tip**: Model availability in a project is subject to regional quotas. If you don't have enough quota to deploy the model in your project's region, you can use a different chat-enabled *gpt* model that supports chat completion. Alternatively, you can create a new project in a different region.
+    > **Tip**: Model availability in a project is subject to regional quotas. If you don't have enough quota to deploy the model in your project's region, you can use a different chat-enabled *gpt* model that supports chat completion. Alternatively, you can create a new project in a different region.
 
 1. Use the **Deploy** button to deploy the model using the default settings. Deployment may take a minute or so. If deployment with the default settings fails, you can try using custom settings.
 
@@ -134,7 +120,7 @@ Your Microsoft Foundry resource provides an endpoint in which you can deploy mod
 
 1. Ensure your model deployment is selected in the playground.
 
-    > ![Image of Anton.](../Labs/media/anton-icon.png)<br/>**Tip**: Remember the model deployment name. You'll need it later.
+    > **Tip**: Remember the model deployment name. You'll need it later.
 
 1. Use the button at the bottom of the left navigation pane to hide it and give yourself more room to work with.
 1. In the **Chat** pane, enter a prompt such as `Who was Ada Lovelace?`, and review the response.
@@ -159,7 +145,7 @@ Now that you have a Microsoft Foundry resource in Azure, you can use its models 
 
     You'll need these values to configure the chat application.
 
-    > ![Image of Anton.](../Labs/media/anton-icon.png)<br/>**Tip**: If you are using a corporate or school Azure subscription that has a policy preventing key-based authentication, you *can* use Entra ID authentication; but this requires registering the app in your tenant (which requires global admin permissions). As an option of last-resort, an alternative, browser-based (non-Azure) version of the app is available at [https://aka.ms/computing-history-browser](https://aka.ms/computing-history-browser){:target="_blank"}.
+    > **Tip**: If you are using a corporate or school Azure subscription that has a policy preventing key-based authentication, you *can* use Entra ID authentication; but this requires registering the app in your tenant (which requires global admin permissions). As an option of last-resort, an alternative, browser-based (non-Azure) version of the app is available at [https://aka.ms/computing-history-browser](https://aka.ms/computing-history-browser){:target="_blank"}.
 
 1. Open a second browser tab, and navigate to the [Computing History Agent](https://aka.ms/computing-history-foundry){:target="_blank"} app at `https://aka.ms/computing-history-foundry`.
 
@@ -228,7 +214,7 @@ Now that you have a Microsoft Foundry resource in Azure, you can use its models 
 
 1. Try some of the other computer images you extracted.
 
-    > ![Image of Anton.](../Labs/media/anton-icon.png)<br/>**Tip**: You can also search for your own images of vintage computers on [Bing](https://www.bing.com/images/search?q=vintage+computers){:target="_blank"}.
+    > **Tip**: You can also search for your own images of vintage computers on [Bing](https://www.bing.com/images/search?q=vintage+computers){:target="_blank"}.
 
 ### Explore information extraction
 
@@ -241,7 +227,7 @@ Now that you have a Microsoft Foundry resource in Azure, you can use its models 
 
 1. Try the other PCB images you extracted, and see if the agent can help you identify the type of computers they may have come from.
 
-    > ![Image of Anton.](../Labs/media/anton-icon.png)<br/>**Tip**: You can also search for your own images on [Bing](https://www.bing.com/images/search?q=vintage-computer-component-serial-numbers){:target="_blank"}. Try searching for serial number labels from specific vintage computers
+    > **Tip**: You can also search for your own images on [Bing](https://www.bing.com/images/search?q=vintage-computer-component-serial-numbers){:target="_blank"}. Try searching for serial number labels from specific vintage computers
 
 ### Explore safety guardrails
 
@@ -292,8 +278,6 @@ If you have finished exploring Microsoft Foundry, you should delete the resource
 1. Open the [Azure portal](https://portal.azure.com){:target="_blank"} at `https://portal.azure.com` and view the contents of the resource group where you deployed the project used in this exercise.
 1. On the toolbar, select **Delete resource group**.
 1. Enter the resource group name and confirm that you want to delete it.
-
-> ![Anton avatar.](../Labs/media/anton-icon.png)<br/>If you used the [*Ask Anton*](https://aka.ms/choose-anton){:target="_blank"} app during this lab, we'd love you to [tell us about your experience with it](https://forms.office.com/r/fC0ndfBQeK){:target="_blank"}!
 
 ---
 

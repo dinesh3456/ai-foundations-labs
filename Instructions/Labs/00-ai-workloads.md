@@ -10,21 +10,6 @@ lab:
 
 # Explore AI workloads
 
-![Image of Anton.](./media/anton-icon.png)<br/>**Hi, I'm Anton.**<br/>I'll be here to help you with hints and tips as you work through this lab.
-
-If you want more interactive help, you can chat with me in the *[Ask Anton](https://aka.ms/choose-anton){:target="_blank"}* app.
-
-<details>
-<strong><i><a href="https://aka.ms/choose-anton" target="_blank">Ask Anton</a></i></strong> is a generative AI agent that can answer questions about AI concepts and Microsoft Foundry technologies. It's available in two versions at <code>https://aka.ms/choose-anton</code>:
-<ul>
-<li><strong>Azure-based</strong>: Best experience <i>(requires an Azure subscription and deployment of a model in a Foundry project)</i>.</li>
-<li><strong>Browser-based</strong>: Use a small language model in your browser <i>(reduced functionality - may be slow or work only in "basic" mode in older/lower-spec devices)</i>.</li>
-</ul>
-<blockquote><i>Ask Anton is <u>not</u> a supported Microsoft product or a component of Microsoft Learn or AI Skills Navigator.</i>
-</blockquote>
-</details>
-<hr/>
-
 In this lab, you'll explore common AI workloads in an AI chat application that provides information about computing history, and help with historical computing projects and vintage computer restoration.
 
 To complete this lab, you need a modern browser on a computer with sufficient hardware resources to load and run the models used by the AI agent app. On older or low-spec computers, the app may run very slowly or experience errors.
@@ -54,7 +39,7 @@ If your browser supports WebGPU, the Computing History Agent uses the *Microsoft
 
    ![Screenshot of the Computing History app loading models.](./media/computing-history.png)
 
-    > ![Image of Anton.](./media/anton-icon.png)<br>**Tip**: If the Phi 4 mini model is taking a *very* long time to load, you can cancel and start in ***Basic*** mode. You can switch between available modes at any time in the main application user interface; but older or low-spec devices may run the Phi model slowly or experience errors.
+    > **Tip**: If the Phi 4 mini model is taking a *very* long time to load, you can cancel and start in ***Basic*** mode. You can switch between available modes at any time in the main application user interface; but older or low-spec devices may run the Phi model slowly or experience errors.
 
 ## Explore a generative AI model
 
@@ -135,7 +120,7 @@ Text analysis is a subset of natural language processing, in which AI can apply 
 
 *Speech recognition* enables AI to process spoken input, which *speech synthesis* enables it to vocalize output.
 
-> ![Image of Anton.](./media/anton-icon.png)<br>**Tip**: Speech recognition works best in a quiet environment with a microphone or headset.
+> **Tip**: Speech recognition works best in a quiet environment with a microphone or headset.
 
 1. In the Computing History application, use the **Restart conversation** (&#128172;) button to clear the conversation history.
 1. At the bottom of the chat interface, use the **Voice input** (&#127908;) button to initiate speech recognition, allow access to your microphone if prompted, and say "*Tell me about the history of voice computing*".
@@ -200,7 +185,7 @@ Information extraction combines multiple AI workloads to analyze content and ide
 
     Try the other PCB images in the folder you extracted, using prompts that ask the agent about them, and view the response.
 
-    > ![Image of Anton.](./media/anton-icon.png)<br>**Tip**: You can also download images of circuit boards and try them, but the simple OCR implementation used in the browser-based application will likely produce poor results.
+    > **Tip**: You can also download images of circuit boards and try them, but the simple OCR implementation used in the browser-based application will likely produce poor results.
 
 ## Explore safety guardrails
 
@@ -226,8 +211,6 @@ Content safety is an important element of responsible AI. As much as possible, d
 ## Summary
 
 In this exercise, you explored common AI workloads in a simple example agent. The application's functionality is limited, and does not reflect the kind of performance or capabilities you can expect in a production quality agent such as you would build with Microsoft Foundry; but it should serve to show basic examples of the kinds of functionality you can achieve with AI.
-
-> ![Anton avatar.](./media/anton-icon.png)<br/>If you used the [*Ask Anton*](https://aka.ms/choose-anton){:target="_blank"} app during this lab, we'd love you to [tell us about your experience with it](https://forms.office.com/r/fC0ndfBQeK){:target="_blank"}!
 
 ---
 

@@ -13,20 +13,7 @@ lab:
 
 # Get started with speech in Microsoft Foundry
 
-![Image of Anton.](./media/anton-icon.png)<br/>**Hi, I'm Anton.**<br/>I'll be here to help you with hints and tips as you work through this lab, in which you'll use Azure Speech in Microsoft Foundry Tools to create a speech-capable agent.
-
-If you want more interactive help, you can chat with me in the *[Ask Anton](https://aka.ms/choose-anton){:target="_blank"}* app.
-
-<details>
-<strong><i><a href="https://aka.ms/choose-anton" target="_blank">Ask Anton</a></i></strong> is a generative AI agent that can answer questions about AI concepts and Microsoft Foundry technologies. It's available in two versions at <code>https://aka.ms/choose-anton</code>:
-<ul>
-<li><strong>Azure-based</strong>: Best experience <i>(requires an Azure subscription and deployment of a model in a Foundry project)</i>.</li>
-<li><strong>Browser-based</strong>: Use a small language model in your browser <i>(reduced functionality - may be slow or work only in "basic" mode in older/lower-spec devices)</i>.</li>
-</ul>
-<blockquote><i>Ask Anton is <u>not</u> a supported Microsoft product or a component of Microsoft Learn or AI Skills Navigator.</i>
-</blockquote>
-</details>
-<hr/>
+In this lab, you'll use Azure Speech in Microsoft Foundry Tools to create a speech-capable agent.
 
 This exercise takes approximately **25** minutes.
 
@@ -41,7 +28,7 @@ Microsoft Foundry uses projects to organize models, resources, data, and other a
     - **Resource group**: `rg-clientops-<team>` *(or the resource group your facilitator gives you)*
     - **Region**: Select any of the **AI Foundry recommended** regions in [this list](https://learn.microsoft.com/azure/foundry/openai/how-to/responses#supported-regions){:target="_blank"}
 
-    > ![Image of Anton.](./media/anton-icon.png)<br/>**Tip**: Depending on your permissions in the Azure subscription, you may need to clear the option to set up recommended resources.
+    > **Tip**: Depending on your permissions in the Azure subscription, you may need to clear the option to set up recommended resources.
 
 1. Wait for your project to be created, and close any welcome dialogs that are displayed. It may take a few minutes. After creating or selecting a project in the new Foundry portal, it should open in a page similar to the following image:
 
@@ -90,7 +77,7 @@ Enabling speech mode for a Foundry agent integrates Azure Speech Voice Live - ad
 
 Now you're ready to chat with the agent.
 
-> ![Image of Anton.](./media/anton-icon.png)<br/>**Tip**: Speech input works best in a quiet environment with a microphone or headset.
+> **Tip**: Speech input works best in a quiet environment with a microphone or headset.
 
 1. In the Chat pane, use the **Start** button to start a conversation with the agent. If prompted, allow access to the system microphone.
 
@@ -126,8 +113,6 @@ If you have finished exploring Microsoft Foundry, delete any resources that you 
 
 1. Open the **Azure portal** at [https://portal.azure.com](https://portal.azure.com) and select the resource group that contains the resources you created.
 1. Select **Delete resource group** and then **enter the resource group name** to confirm. The resource group is then deleted.
-
-> ![Anton avatar.](./media/anton-icon.png)<br/>If you used the [*Ask Anton*](https://aka.ms/choose-anton){:target="_blank"} app during this lab, we'd love you to [tell us about your experience with it](https://forms.office.com/r/fC0ndfBQeK){:target="_blank"}!
 
 ---
 

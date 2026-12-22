@@ -12,20 +12,7 @@ lab:
 
 # Get started with voice agents in Microsoft Foundry
 
-![Image of Anton.](./media/anton-icon.png)<br/>**Hi, I'm Anton.**<br/>I'll be here to help you with hints and tips as you work through this lab; in which you'll configure a voice agent in Microsoft Foundry. You'll learn how to set up listening and speaking layers, write instructions optimized for voice, and test your agent with realistic scenarios.
-
-If you want more interactive help, you can chat with me in the *[Ask Anton](https://aka.ms/choose-anton){:target="_blank"}* app.
-
-<details>
-<strong><i><a href="https://aka.ms/choose-anton" target="_blank">Ask Anton</a></i></strong> is a generative AI agent that can answer questions about AI concepts and Microsoft Foundry technologies. It's available in two versions at <code>https://aka.ms/choose-anton</code>:
-<ul>
-<li><strong>Azure-based</strong>: Best experience <i>(requires an Azure subscription and deployment of a model in a Foundry project)</i>.</li>
-<li><strong>Browser-based</strong>: Use a small language model in your browser <i>(reduced functionality - may be slow or work only in "basic" mode in older/lower-spec devices)</i>.</li>
-</ul>
-<blockquote><i>Ask Anton is <u>not</u> a supported Microsoft product or a component of Microsoft Learn or AI Skills Navigator.</i>
-</blockquote>
-</details>
-<hr/>
+In this lab, you'll configure a voice agent in Microsoft Foundry. You'll learn how to set up listening and speaking layers, write instructions optimized for voice, and test your agent with realistic scenarios.
 
 This exercise should take approximately **30** minutes to complete.
 
@@ -42,7 +29,7 @@ Microsoft Foundry uses *projects* to organize models, resources, data, and other
     - **Resource group**: `rg-clientops-<team>` *(or the resource group your facilitator gives you)*
     - **Region**: Select any of the **AI Foundry recommended** regions in [this list](https://learn.microsoft.com/azure/foundry/openai/how-to/responses#supported-regions){:target="_blank"}
 
-    > ![Image of Anton.](./media/anton-icon.png)<br/>**Tip**: Depending on your permissions in the Azure subscription, you may need to clear the option to set up recommended resources.
+    > **Tip**: Depending on your permissions in the Azure subscription, you may need to clear the option to set up recommended resources.
 
 1. Wait for your project to be created, and close any welcome dialogs that are displayed. It may take a few minutes. After creating or selecting a project in the new Foundry portal, it should open in a page similar to the following image:
 
@@ -103,7 +90,7 @@ Configure how your agent hears and understands callers.
 1. Under **Automatic turn detection**:
     - Verify `Azure Semantic Multilingual` is selected for conversational scenarios. This understands when a caller finishes speaking, not just silence.
 
-    > ![Image of Anton.](./media/anton-icon.png)<br/>**Tip**: Turn detection is critical. If it's too aggressive, your agent interrupts callers. Too passive, and it waits awkwardly. The semantic mode handles natural pauses in speech better.
+    > **Tip**: Turn detection is critical. If it's too aggressive, your agent interrupts callers. Too passive, and it waits awkwardly. The semantic mode handles natural pauses in speech better.
 
 1. Under **Audio enhancement**:
     - Ensure **Noise suppression** and **Echo cancellation** are both enabled to handle real-world phone environments.
@@ -112,7 +99,7 @@ Configure how your agent hears and understands callers.
     - Select **Interim response**.
     - Select **LLM-generated messages**.
 
-    > ![Image of Anton.](./media/anton-icon.png)<br/>**Tip**: Interim responses are crucial if your agent calls tools that take more than 1.5 seconds. Without them, callers think the call dropped during the silence.
+    > **Tip**: Interim responses are crucial if your agent calls tools that take more than 1.5 seconds. Without them, callers think the call dropped during the silence.
 
 3. Use **Select** to save your changes.
 
@@ -144,7 +131,7 @@ Now it's time to test your agent. Currently, your agent doesn't have a knowledge
 
 3. After testing, select **End session**.
 
-> ![Image of Anton.](./media/anton-icon.png)<br/>**Tip**: For a more robust experience, you can try configuring a knowledge base with a return policy and see how the agent responds to related queries.
+> **Tip**: For a more robust experience, you can try configuring a knowledge base with a return policy and see how the agent responds to related queries.
 
 ## Summary
 
@@ -165,8 +152,6 @@ If you've finished exploring Microsoft Foundry, delete the resources created in 
 1. Open the [Azure portal](https://portal.azure.com){:target="_blank"} at `https://portal.azure.com` and view your resource group.
 1. On the toolbar, select **Delete resource group**.
 1. Enter the resource group name and confirm deletion.
-
-> ![Anton avatar.](./media/anton-icon.png)<br/>If you used the [*Ask Anton*](https://aka.ms/choose-anton){:target="_blank"} app during this lab, we'd love to [hear about your experience](https://forms.office.com/r/fC0ndfBQeK){:target="_blank"}!
 
 ---
 
