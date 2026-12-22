@@ -9,7 +9,7 @@ These labs and capstones accompany the **AI Foundations Deep Dive** course (AI-9
 
 Most activities run in the Microsoft Foundry portal and need no programming. Work through each module's activities in the order listed.
 
-> **Note**: Use the names in [Course naming conventions](naming-conventions.md) in every activity, and keep your `clientops-<team>` project until the final capstone is finished. All data in these activities is synthetic.
+> **Note**: Use the names in [Course naming conventions](naming-conventions.md) in every activity, and keep your `clientops-<yourname>` project until the final capstone is finished. All data in these activities is synthetic.
 
 ## Module 1: AI foundations, machine learning and responsible AI
 

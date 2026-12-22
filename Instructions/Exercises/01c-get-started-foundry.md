@@ -22,10 +22,10 @@ This exercise should take approximately **40** minutes to complete: about 30 min
 Microsoft Foundry uses *projects* to organize models, resources, data, and other assets used to develop an AI solution. Projects are associated with an Azure *Microsoft Foundry* resource, which provides the cloud services required to support AI app and agent development on Azure.
 
 1. In a web browser, open [Microsoft Foundry](https://ai.azure.com){:target="_blank"} at `https://ai.azure.com` and sign in using your Azure credentials. Close any tips or quick start panes that are opened the first time you sign in, and if necessary use the **Foundry** logo at the top left to navigate to the home page.
-1. If you do not have any existing projects, you may be prompted to create one. If so, create a new project named `clientops-<team>` (for example, `clientops-team3`); expanding the  **Advanced options** area to specify the following settings for your project:
-    - **Foundry resource**: `clientops-<team>-resource`
+1. If you do not have any existing projects, you may be prompted to create one. If so, create a new project named `clientops-<yourname>` (for example, `clientops-priyas`); expanding the  **Advanced options** area to specify the following settings for your project:
+    - **Foundry resource**: `clientops-<yourname>-resource`
     - **Subscription**: *Your Azure subscription*
-    - **Resource group**: `rg-clientops-<team>` *(or the resource group your facilitator gives you)*
+    - **Resource group**: `rg-clientops-<yourname>` *(or the resource group your facilitator gives you)*
     - **Region**: Select any of the **AI Foundry recommended** regions in [this list](https://learn.microsoft.com/azure/foundry/openai/how-to/responses#supported-regions){:target="_blank"}
 
     > **Tip**: Depending on your permissions in the Azure subscription, you may need to clear the option to set up recommended resources.
@@ -266,8 +266,8 @@ Your project is now ready for the rest of the course. In this last task, you giv
 1. Set up a course folder on your computer, where you keep your work for the whole course:
     - In **Documents** (or another place you can find again), create a folder named `AI Foundations Course`.
     - Inside it, create a folder named `Project details`.
-1. Download the project record file: **[Project-Record.docx](../../Downloads/Project-Record.docx)**. Move it into your `Project details` folder, and rename it `Project-Record-<team>.docx`, for example `Project-Record-team3.docx`.
-1. Open the file, and fill in your name, team, project name, Foundry resource, resource group, region, project endpoint and model deployment name. The file shows where to find each one. Save the file.
+1. Download the project record file: **[Project-Record.docx](../../Downloads/Project-Record.docx)**. Move it into your `Project details` folder, and rename it `Project-Record-<yourname>.docx`, for example `Project-Record-priyas.docx`.
+1. Open the file, and fill in your name, your short name, project name, Foundry resource, resource group, region, project endpoint and model deployment name. The file shows where to find each one. Save the file.
 
     > **Important**: Don't write the project API key in this file. Copy it from the project's **Home** page whenever you need it.
 
@@ -281,9 +281,9 @@ in this exercise, you explored a Microsoft Foundry project and familiarized your
 
 Keep everything you created in this lab. You use it in **Capstone 1** and in every module after that:
 
-- the `clientops-<team>` project and its Foundry resource, `clientops-<team>-resource`
+- the `clientops-<yourname>` project and its Foundry resource, `clientops-<yourname>-resource`
 - the `gpt-5.4-mini` model deployment
-- the resource group, `rg-clientops-<team>`
+- the resource group, `rg-clientops-<yourname>`
 
 > **Important**: Don't delete the resource group or the project. You delete everything at the end of the course, in the final capstone.
 

@@ -23,10 +23,10 @@ This exercise should take approximately **20** minutes to complete.
 Microsoft Foundry uses *projects* to organize models, resources, data, and other assets used to develop an AI solution.
 
 1. In a web browser, open [Microsoft Foundry](https://ai.azure.com){:target="_blank"} at `https://ai.azure.com` and sign in using your Azure credentials. Close any tips or quick start panes that are opened the first time you sign in, and if necessary use the **Foundry** logo at the top left to navigate to the home page.
-1. If you already have your `clientops-<team>` project from Module 1, select it and go to the next step. If you do not have any existing projects, you may be prompted to create one. If so, create a new project named `clientops-<team>` (for example, `clientops-team3`); expanding the  **Advanced options** area to specify the following settings for your project:
-    - **Foundry resource**: `clientops-<team>-resource`
+1. If you already have your `clientops-<yourname>` project from Module 1, select it and go to the next step. If you do not have any existing projects, you may be prompted to create one. If so, create a new project named `clientops-<yourname>` (for example, `clientops-priyas`); expanding the  **Advanced options** area to specify the following settings for your project:
+    - **Foundry resource**: `clientops-<yourname>-resource`
     - **Subscription**: *Your Azure subscription*
-    - **Resource group**: `rg-clientops-<team>` *(or the resource group your facilitator gives you)*
+    - **Resource group**: `rg-clientops-<yourname>` *(or the resource group your facilitator gives you)*
     - **Region**: Select any of the **AI Foundry recommended** regions in [this list](https://learn.microsoft.com/azure/foundry/openai/how-to/responses#supported-regions){:target="_blank"}
 
     > **Tip**: Depending on your permissions in the Azure subscription, you may need to clear the option to set up recommended resources.
@@ -97,7 +97,7 @@ Foundry IQ is a central connection point for data sources that agents can use as
 
     Enter the following values, accept the cost aknowledgement, and create your resource:
 
-    - **Resource name**: `clientops-<team>-search`
+    - **Resource name**: `clientops-<yourname>-search`
     - **Subscription**: *Your Azure subscription.*
     - **Resource group**: *The resource group containing your Microsoft Foundry resource.*
     - **Region**: Any available region.
@@ -181,12 +181,12 @@ Using Foundry IQ offers many advantages over a custom implementation of the retr
 
 Keep these, because the capstones use them:
 
-- the Foundry IQ search resource, `clientops-<team>-search`, and its role assignment: **Capstone 2** builds the course knowledge base on it, and Capstones 4 and 6 and the final capstone use that knowledge base
+- the Foundry IQ search resource, `clientops-<yourname>-search`, and its role assignment: **Capstone 2** builds the course knowledge base on it, and Capstones 4 and 6 and the final capstone use that knowledge base
 - your project and the `gpt-5.4-mini` deployment
 
 The `expenses-agent` agent and the `expenses-documentation` knowledge base are only for practice, and no later activity uses them. You can leave them, or delete just those two items from the **Agents** tab and the **Knowledge** page.
 
-> **Important**: Don't delete your `clientops-<team>` project, its Foundry resource or the resource group: the next labs and capstones use them. You delete everything at the end of the course, in the final capstone.
+> **Important**: Don't delete your `clientops-<yourname>` project, its Foundry resource or the resource group: the next labs and capstones use them. You delete everything at the end of the course, in the final capstone.
 
 > **Note**: The Foundry IQ search resource (Basic tier) is charged for every hour it exists, even when no one is using it. Facilitators: plan the course so that it is created close to Capstone 2, and make sure it is deleted at the end of the course.
 

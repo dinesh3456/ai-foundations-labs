@@ -23,10 +23,10 @@ This exercise should take approximately **30** minutes to complete.
 Microsoft Foundry uses *projects* to organize models, resources, data, and other assets used to develop an AI solution. You'll need a project to create your voice agent.
 
 1. In a web browser, open [Microsoft Foundry](https://ai.azure.com){:target="_blank"} at `https://ai.azure.com` and sign in using your Azure credentials. Close any tips or quick start panes that are opened the first time you sign in, and if necessary use the **Foundry** logo at the top left to navigate to the home page.
-1. If you already have your `clientops-<team>` project from Module 1, select it and go to the next step. If you do not have any existing projects, you may be prompted to create one. If so, create a new project named `clientops-<team>` (for example, `clientops-team3`); expanding the  **Advanced options** area to specify the following settings for your project:
-    - **Foundry resource**: `clientops-<team>-resource`
+1. If you already have your `clientops-<yourname>` project from Module 1, select it and go to the next step. If you do not have any existing projects, you may be prompted to create one. If so, create a new project named `clientops-<yourname>` (for example, `clientops-priyas`); expanding the  **Advanced options** area to specify the following settings for your project:
+    - **Foundry resource**: `clientops-<yourname>-resource`
     - **Subscription**: *Your Azure subscription*
-    - **Resource group**: `rg-clientops-<team>` *(or the resource group your facilitator gives you)*
+    - **Resource group**: `rg-clientops-<yourname>` *(or the resource group your facilitator gives you)*
     - **Region**: Select any of the **AI Foundry recommended** regions in [this list](https://learn.microsoft.com/azure/foundry/openai/how-to/responses#supported-regions){:target="_blank"}
 
     > **Tip**: Depending on your permissions in the Azure subscription, you may need to clear the option to set up recommended resources.
@@ -149,7 +149,7 @@ Keep your project and the `gpt-5.4-mini` deployment for the next labs and capsto
 
 The `customer-support-agent` agent is only for practice. **Capstone 4** builds its own voice agent, `returns-voice-agent`. You can leave the practice agent, or delete just that agent from the **Agents** tab on the **Build** page.
 
-> **Important**: Don't delete your `clientops-<team>` project, its Foundry resource or the resource group: the next labs and capstones use them. You delete everything at the end of the course, in the final capstone.
+> **Important**: Don't delete your `clientops-<yourname>` project, its Foundry resource or the resource group: the next labs and capstones use them. You delete everything at the end of the course, in the final capstone.
 
 ---
 

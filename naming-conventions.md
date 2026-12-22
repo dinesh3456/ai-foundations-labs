@@ -5,15 +5,20 @@ permalink: naming-conventions.html
 
 # Course naming conventions
 
-Use these names in every lab and capstone, so that what you create in one activity is ready for the next. Replace `<team>` with your team name in lower case, for example `team3`.
+Use these names in every lab and capstone, so that what you create in one activity is ready for the next. Everyone works in their own project. Replace `<yourname>` with your own short name:
+
+- Use your first name and the first letter of your last name, for example `priyas` for Priya Shah.
+- Use lowercase letters only: no spaces, dots or accents, and no more than 12 letters.
+- If someone in your class already uses the same short name, add a number, for example `priyas2`. Your facilitator can confirm the names before the first lab.
+- Use the same short name everywhere in the course, including in the names of your files.
 
 | Item | Name | First created in | Used again in |
 |---|---|---|---|
-| Resource group | `rg-clientops-<team>` *(or the one your facilitator gives you)* | Module 1 lab | All labs and capstones |
-| Foundry resource | `clientops-<team>-resource` | Module 1 lab | All labs and capstones |
-| Foundry project | `clientops-<team>` | Module 1 lab | All labs and capstones |
+| Resource group | `rg-clientops-<yourname>` *(or the one your facilitator gives you)* | Module 1 lab | All labs and capstones |
+| Foundry resource | `clientops-<yourname>-resource` | Module 1 lab | All labs and capstones |
+| Foundry project | `clientops-<yourname>` | Module 1 lab | All labs and capstones |
 | Model deployment | `gpt-5.4-mini` | Module 1 lab | All labs and capstones |
-| Foundry IQ (Azure AI Search) resource | `clientops-<team>-search` | Module 2 Foundry IQ lab | Capstones 2, 4, 6 and the final capstone |
+| Foundry IQ (Azure AI Search) resource | `clientops-<yourname>-search` | Module 2 Foundry IQ lab | Capstones 2, 4, 6 and the final capstone |
 | Triage agent | `email-triage-agent` | Capstone 1 | Kept for later modules |
 | Knowledge base | `client-x-knowledge`, with sources `client-x-policy` and `client-x-orders` | Capstone 2 | Capstones 4, 6 and the final capstone |
 | Policy agent | `client-policy-agent` | Capstone 2 | Capstone 6 and the final capstone |
@@ -31,11 +36,11 @@ Keep all your course work in one folder on your computer, with one subfolder for
 ```text
 AI Foundations Course
     Project details
-        Project-Record-<team>.docx
+        Project-Record-<yourname>.docx
     Capstone 1
-        Capstone-1-Results-<YourName>-<team>.docx
+        Capstone-1-Results-<yourname>.docx
     Capstone 2
         ...
 ```
 
-Each capstone gives you a results file to download. Name it `Capstone-<number>-Results-<YourName>-<team>.docx`, for example `Capstone-1-Results-PriyaShah-team3.docx`, and fill it in yourself, even when your team shares a project.
+Each capstone gives you a results file to download. Name it `Capstone-<number>-Results-<yourname>.docx`, for example `Capstone-1-Results-priyas.docx`, and fill it in with your own work.

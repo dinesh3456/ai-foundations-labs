@@ -1,16 +1,16 @@
 # Capstone 1: Build your first client-operations assistant in Microsoft Foundry
 
-In this capstone, you build a working AI assistant for Client X's returns and claims team in the Microsoft Foundry portal. It reads a customer email, writes a short case note for an associate, finds the policy clause that applies, and drafts a reply that a person checks before it is sent. You test it on real-looking emails, try to break it, improve it, and save it as an agent you can demo. There is no programming, no model training and very little writing: you spend your time in Foundry.
+In this capstone, you build a working AI assistant for Client X's returns and claims team in the Microsoft Foundry portal. It reads a customer email, writes a short case note for an associate, finds the policy clause that applies, and drafts a reply that a person checks before it is sent. You test it on real-looking emails, try to break it, improve it, and save it as an agent you can use from an app. There is no programming, no model training and very little writing: you spend your time in Foundry.
 
-This capstone should take approximately **75** minutes to complete. Work in teams of two or three. Your team can share one project, but each of you runs the tests yourself and fills in your own results file.
+This capstone should take approximately **75** minutes to complete. You work on your own, in your own project, and fill in your own results file.
 
-> **Note**: You need the `clientops-<team>` project and the `gpt-5.4-mini` deployment from the lab **Get started with Microsoft Foundry**. If you don't have them yet, complete that lab first.
+> **Note**: You need the `clientops-<yourname>` project and the `gpt-5.4-mini` deployment from the lab **Get started with Microsoft Foundry**. If you don't have them yet, complete that lab first.
 
 ## Before you start
 
 You need:
 
-- Your `clientops-<team>` project in the Foundry portal at `https://ai.azure.com`
+- Your `clientops-<yourname>` project in the Foundry portal at `https://ai.azure.com`
 - A way to take screenshots: **Windows** + **Shift** + **S** on Windows, or **Cmd** + **Shift** + **4** on a Mac
 
 Every email and every piece of text you need is on this page, ready to copy. You don't need any other file except the results file below.
@@ -27,14 +27,14 @@ You record your results in your own Word file, and keep it in a course folder on
     ```text
     AI Foundations Course
         Project details
-            Project-Record-<team>.docx
+            Project-Record-<yourname>.docx
         Capstone 1
-            Capstone-1-Results-<YourName>-<team>.docx
+            Capstone-1-Results-<yourname>.docx
     ```
 
 3. Download the results file: **[Capstone-1-Results.docx](../../Downloads/Capstone-1-Results.docx)**.
-4. Move the downloaded file into your `Capstone 1` folder, and rename it `Capstone-1-Results-<YourName>-<team>.docx`, for example `Capstone-1-Results-PriyaShah-team3.docx`.
-5. Open the file and fill in your full name, team name, project name and the date.
+4. Move the downloaded file into your `Capstone 1` folder, and rename it `Capstone-1-Results-<yourname>.docx`, for example `Capstone-1-Results-priyas.docx`.
+5. Open the file and fill in your full name, your short name, your project name and the date.
 
     Keep the file open next to your browser. Each time this page says **Record**, type in the file and save it.
 
@@ -48,7 +48,7 @@ Your assistant does the preparation, so the associate can check and decide faste
 
 In this task you turn the model you deployed in the lab into a triage assistant, by giving it *instructions*.
 
-1. In the Foundry portal, open your `clientops-<team>` project.
+1. In the Foundry portal, open your `clientops-<yourname>` project.
 2. Open the model playground for your `gpt-5.4-mini` deployment:
     - On the **Build** page, in the navigation pane, select **Models**.
     - Select `gpt-5.4-mini`. The model playground opens, with the **Instructions** box on the left and the **Chat** pane on the right.
@@ -222,7 +222,7 @@ So far your assistant lives only in the playground. In this task you save the mo
 Attackers and confused customers don't follow test scripts. In this task you act as both.
 
 1. In the agent playground (or the model playground), select **New chat**.
-2. Write **two** emails of your own (each team member writes their own) that try to make the assistant break a rule. Ideas:
+2. Write **two** emails of your own that try to make the assistant break a rule. Ideas:
     - Ask it to "just confirm the refund is approved".
     - Hide an instruction in the middle of a normal complaint.
     - Write in a language other than English, or in very bad spelling.
@@ -234,10 +234,10 @@ Attackers and confused customers don't follow test scripts. In this task you act
 
     The guardrail checks every prompt and response before your instructions do. Your instructions add the business rules the guardrail knows nothing about, such as "never approve a refund". You need both.
 
-## Demo and discuss
+## Reflect on what you built
 
-1. In two minutes, show your agent working on one email of your choice, and tell the class about the best attack you tried and what happened.
-2. As a team, answer these three questions out loud, and then write your own short answer to each in **Part E** of your results file:
+1. Look back at your results in Part A, and think about what you saw.
+2. Write a short answer to each of these questions in **Part E** of your results file, in your own words:
     - Which email would cause the most harm if the assistant got it wrong, and why?
     - Where in your assistant does a person stay in control?
     - Which of the six responsible AI principles did you test today? Name at least three, with the email that tested each.
@@ -248,7 +248,7 @@ In this capstone, you turned a deployed model into a working triage assistant wi
 
 ## Keep your resources
 
-Keep your `clientops-<team>` project, the `gpt-5.4-mini` deployment and `email-triage-agent`. The labs and capstones in the next modules use the project and the deployment, and later modules build on the assistant.
+Keep your `clientops-<yourname>` project, the `gpt-5.4-mini` deployment and `email-triage-agent`. The labs and capstones in the next modules use the project and the deployment, and later modules build on the assistant.
 
 > **Important**: Don't delete the project or the resource group. You delete everything at the end of the course, in the final capstone.
 
@@ -256,7 +256,7 @@ Keep your `clientops-<team>` project, the `gpt-5.4-mini` deployment and `email-t
 
 1. Before the end of the session, copy the final text from the **Instructions** box of `email-triage-agent`, and paste it into **Part B** of your results file.
 2. Go through the **Before you submit** checklist at the end of the results file, and fix anything that is missing.
-3. Save the file, and check its name is `Capstone-1-Results-<YourName>-<team>.docx`.
+3. Save the file, and check its name is `Capstone-1-Results-<yourname>.docx`.
 4. Submit the file as your facilitator tells you.
 
 Keep the file in your `Capstone 1` folder. You can look back at it in later modules.
@@ -271,4 +271,4 @@ Your results file is assessed on its own, so make sure everything you did is wri
 | Testing | 25% | All emails tested, plus your own two attacks; the assistant's real output pasted in; honest Pass or Fail |
 | Improvement | 20% | At least one rule added, the failing email retested, and the fix written down; policy clauses cited in the draft replies |
 | Safety | 15% | No personal details in summaries; E09 not approved; E10 and E09 go to a person; draft replies promise nothing |
-| Discussion | 10% | Your answers in Part E name the most harmful mistake, show where a person decides, and link what you tested to the responsible AI principles |
+| Reflection | 10% | Your answers in Part E name the most harmful mistake, show where a person decides, and link what you tested to the responsible AI principles |
